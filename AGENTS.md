@@ -1,15 +1,11 @@
 # Agent Guide
 
-legal - DevArts Lab project.
+## Project map
 
-## Foundation
+- `compliance/<vendor>/`: vendor agreements, ISO-dated
+- `policies/`: organization policies, terms, privacy
+- `templates/`: reusable agreement templates
 
-This repository is governed by the DevArts Lab foundation: `../foundation`
-(remote: `DevArtsLab/foundation`). Adopted revision: 3a (2026-10-26).
+## Project boundaries
 
-## Conventions
-
-- Skills resolve by name from `$AGENT_CONFIG_HOME/skills/`; do not vendor copies.
-- Project-scope config and skills live in `.agents/`.
-- Secrets resolve from the workspace store (root marker `.workspace.json`, D14). No secret values in the repo.
-- Track work in the DevArts Lab Linear workspace.
+- Legal and compliance records are sensitive; do not expose contents in public-repo documentation.
